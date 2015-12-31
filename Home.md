@@ -3,7 +3,7 @@
 
 ##### Simple-but-clever task management application!
 
-[windos logo](http://www.mediafire.com/view/4p0k4t4mr8a920x/logo.jpg)
+[windos logo](http://www.mediafire.com/convkey/6229/4p0k4t4mr8a920xzg.jpg)
 
 [windos](https://github.com/metamaker/windos) is a port of [todos](https://github.com/metamaker/todos) application for Windows OS family.
 
